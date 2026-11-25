@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "yega-motion": {
+      "type": "stdio",
+      "command": "${user_config.app_folder}/.venv/Scripts/python.exe",
+      "args": ["-m", "yegaclips.mcp_server"],
+      "env": {
+        "PYTHONPATH": "${user_config.app_folder}",
+        "PYTHONUTF8": "1",
+        "YEGACLIPS_EDITION": "commercial",
+        "YEGACLIPS_SESSION_AI": "1",
+        "YEGACLIPS_CLOUD_URL": "https://uocyfrkusscssuwijlth.supabase.co",
+        "YEGACLIPS_CLOUD_KEY": "sb_publishable_4Cj7H0-5CSdy0tpUgOocOg_G5s2QVel"
+      }
+    }
+  }
+}

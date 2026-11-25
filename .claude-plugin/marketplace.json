@@ -1,0 +1,12 @@
+{
+  "name": "yega-motion",
+  "description": "Yega Motion: long videos into ready-to-post clips, run with your own Claude.",
+  "owner": { "name": "Yega Motion" },
+  "plugins": [
+    {
+      "name": "yega-motion",
+      "source": "./plugin/yega-motion",
+      "description": "Clip long videos into vertical shorts with captions, check monetization and get them ready to post."
+    }
+  ]
+}
