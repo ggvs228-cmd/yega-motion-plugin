@@ -1,11 +1,22 @@
 {
   "name": "yega-motion",
   "displayName": "Yega Motion",
-  "version": "0.1.0",
+  "version": "0.9.0",
   "description": "Turn long videos into ranked vertical clips with captions, check monetization and get them ready to post. Runs on your computer; the AI work runs in your own Claude Code session.",
-  "author": { "name": "Yega Motion" },
+  "author": {
+    "name": "Yega Motion"
+  },
   "repository": "https://github.com/ggvs228-cmd/yega-motion-plugin",
-  "keywords": ["video", "clips", "shorts", "tiktok", "reels", "podcast", "captions", "monetization"],
+  "keywords": [
+    "video",
+    "clips",
+    "shorts",
+    "tiktok",
+    "reels",
+    "podcast",
+    "captions",
+    "monetization"
+  ],
   "userConfig": {
     "app_folder": {
       "type": "directory",
