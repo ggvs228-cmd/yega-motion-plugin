@@ -11,7 +11,7 @@ this Claude Code session, do the thinking: you pick the moments. Use the Yega Mo
 ## 1. Check the plan and the rights
 
 - Call `account_status`. If `signed_up` is false, tell the user to open the Yega Motion app and create their account
-  first. If `videos_left` is 0, say the Demo plan includes 3 videos a month and they can upgrade on the Yega Motion
+  first. If `videos_left` is 0, say the Demo plan includes 1 video a month and they can upgrade on the Yega Motion
   website. Never try to get around a plan limit.
 - Ask for the video file's full path if they did not give one. Yega Motion clips files on this computer, not links.
 - Ask how they have the rights to the video: their own (`own`), a creator's clipping program (`program`), or a license
@@ -46,7 +46,7 @@ Then offer:
 
 ## When something fails
 
-- A plan message ("Create your account first", "includes 3 videos a month", "up to 45 minutes"): show it to the user
+- A plan message ("Create your account first", "includes 1 video a month", "up to 180 minutes"): show it to the user
   as it is, with the upgrade hint. Do not retry.
 - "Not a video file": ask for the right path; supported files are mp4, mov, mkv, webm, avi, m4v, flv and ts.
 - The tools are missing: the plugin's "Yega Motion folder" setting must point at the installed app. The user can change
